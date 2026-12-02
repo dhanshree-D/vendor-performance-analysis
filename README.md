@@ -11,6 +11,7 @@ An End-to-End data analytics project that uses **SQL Server,Python and PowerBI**
 - [Tech Stack](#techstack)
 - [Project workflow](#project-workflow)
 - [KPIs](#kpis)
+- [Dashboard](#dashboard)
 - [Key Findings](#key-findings)
 - [Project Structure](#project-structure)
 - [How to Run ](#how-to-run)
@@ -95,6 +96,10 @@ Calculated in `get_vendor_summary.py`:
 | Stock Turnover | `TotalSalesQuantity / TotalPurchaseQuantity` |
 | Sales-to-Purchase Ratio | `TotalSalesDollars / TotalPurchaseDollars` |
 | Unsold Inventory Value | `(TotalPurchaseQuantity − TotalSalesQuantity) × PurchasePrice` |
+
+## Dashboard
+<img width="1372" height="790" alt="dashboard" src="https://github.com/user-attachments/assets/ae4893b0-83ae-4f84-a976-1aa1f5e24dac" />
+
 
 ## Key Findings
 
